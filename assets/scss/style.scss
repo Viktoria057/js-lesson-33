@@ -1,0 +1,82 @@
+@use 'variables' as *;
+
+*
+{
+    box-sizing: border-box;
+}
+
+html,
+body
+{
+    font-family: Inter, Segoe UI, Arial, system-ui;
+
+    height: 100%;
+    margin: 0;
+
+    color: #e6eef8;
+    background: rgb(55, 142, 144);
+}
+
+.container
+{
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+    padding: 24px;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.greeting
+{
+    font-size: min(12vw, 96px);
+
+    margin: 0 0 8px;
+    padding: 12px 22px;
+
+    letter-spacing: .02em;
+}
+
+.subtitle
+{
+    font-size: 1.1rem;
+
+    margin: 0 0 18px;
+
+    opacity: .85;
+}
+
+.btn
+{
+    font-weight: 600;
+
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    transition: transform .18s ease, box-shadow .18s ease;
+    text-decoration: none;
+
+    color: var(--accent);
+    border: 1px solid rgba(255, 255, 255, .06);
+    border-radius: 12px;
+    background: transparent;
+}
+
+.btn:hover
+{
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 30px rgba(11, 22, 36, .5);
+}
+
+
+@media (max-width:520px)
+{
+    .subtitle
+    {
+        font-size: 1rem;
+    }
+}
